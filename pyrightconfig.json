@@ -1,0 +1,24 @@
+{
+  "include": [
+    "."
+  ],
+  "exclude": [
+    "trufflehog/",
+    "temp-security-setup*/",
+    "temp_scan_repo/",
+    ".mypy_cache/",
+    "__pycache__/",
+    ".venv/",
+    "node_modules/"
+  ],
+  "reportMissingImports": true,
+  "reportMissingTypeStubs": false,
+  "pythonVersion": "3.8",
+  "pythonPlatform": "Windows",
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "python": ".venv/Scripts/python.exe"
+    }
+  ]
+}

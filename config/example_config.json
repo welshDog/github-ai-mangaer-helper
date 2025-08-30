@@ -1,0 +1,11 @@
+{
+  "github_token": "your_github_personal_access_token_here",
+  "api_keys": {
+    "openai": "sk-your-openai-key",
+    "other_service": "key-here"
+  },
+  "database": {
+    "host": "localhost",
+    "password": "db_password"
+  }
+}

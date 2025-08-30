@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "name": "Main Project",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/trufflehog/**": true,
+      "**/temp-security-setup*/**": true,
+      "**/.mypy_cache/**": true,
+      "**/__pycache__/**": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.black-formatter",
+      "ms-vscode.vscode-json",
+      "redhat.vscode-yaml"
+    ]
+  }
+}

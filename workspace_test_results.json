@@ -1,0 +1,67 @@
+{
+  "workspace_stats": {
+    "total_files": 49999,
+    "total_size_mb": 2608.332218170166,
+    "large_files": [
+      [
+        "trufflehog.exe",
+        163.27783203125
+      ],
+      [
+        "trufflehog.tar.gz",
+        61.07766342163086
+      ],
+      [
+        "pack-8ec9719fa5fefd5e3bd079b3707f1c8ed9371120.pack",
+        318.2863187789917
+      ],
+      [
+        "src.zip",
+        49.379271507263184
+      ],
+      [
+        "ct.sym",
+        16.314836502075195
+      ],
+      [
+        "tools.jar",
+        19.270339965820312
+      ],
+      [
+        "rt.jar",
+        67.98939323425293
+      ],
+      [
+        "com.ibm.icu_64.2.0.v20190507-1337.jar",
+        12.626612663269043
+      ],
+      [
+        "pack-73e7cb6d72904d60a23d0b7379c2086700e85a1f.pack",
+        167.20556449890137
+      ],
+      [
+        "libscipy_openblas64_-860d95b1c38e637ce4509f5fa24fbf2a.dll",
+        19.45849609375
+      ]
+    ]
+  },
+  "file_exclusions": {
+    "excluded_files": 18828
+  },
+  "vscode_settings": {
+    "settings_valid": true,
+    "exclusions_configured": true,
+    "python_optimized": true
+  },
+  "search_performance": {
+    "total_files": 49999,
+    "excluded_files": 0,
+    "searchable_files": 49999,
+    "exclusion_ratio": 0.0
+  },
+  "python_analysis": {
+    "pyright_configured": true,
+    "exclusions_present": true
+  },
+  "timestamp": "2025-08-29 23:17:10"
+}

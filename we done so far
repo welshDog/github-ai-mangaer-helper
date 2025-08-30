@@ -1,0 +1,83 @@
+PS C:\code zone\github ai mangaer helper> cd "c:\code zone\github ai mangaer helper"; git clone https://github.com/trufflesecurity/trufflehog.git
+Cloning into 'trufflehog'...
+remote: Enumerating objects: 68114, done.
+remote: Counting objects: 100% (125/125), done.
+remote: Compressing objects: 100% (92/92), done.
+remote: Total 68114 (delta 73), reused 44 (delta 33), pack-reused 67989 (from 2)     
+Receiving objects: 100% (68114/68114), 44.39 MiB | 3.97 MiB/s, done.
+Resolving deltas: 100% (42668/42668), done.
+Updating files: 100% (3322/3322), done.
+PS C:\code zone\github ai mangaer helper> git clone https://github.com/trufflesecurity/trufflehog.git
+fatal: destination path 'trufflehog' already exists and is not an empty directory.
+PS C:\code zone\github ai mangaer helper> git --version
+git version 2.51.0.windows.1
+PS C:\code zone\github ai mangaer helper> winget install --id Git.Git -e --source winget
+Found an existing package already installed. Trying to upgrade the installed package...                                                                                   No available upgrade found.                                                          No newer package versions are available from the configured sources.                 
+PS C:\code zone\github ai mangaer helper> Invoke-WebRequest -Uri "https://github.com/trufflesecurity/trufflehog/releases/download/v3.90.5/trufflehog_3.90.5_windows_amd64.tar.gz" -OutFile "trufflehog.tar.gz"
+trufflehog.exe: Truncated tar archive detected while reading data: Unknown error
+trufflehog.exe: Truncated tar archive detected while reading data: Unknown error
+PS C:\code zone\github ai mangaer helper> winget install Go.Go
+Failed when searching source: winget
+An unexpected error occurred while executing the command:
+0x80073cfc : The application cannot be started. Try reinstalling the application to fix the problem.
+
+No packages were found among the working sources.
+PS C:\code zone\github ai mangaer helper>
+
+                                          cd "c:\code zone\github ai mangaer helper\trufflehog"; go version
+go : The term 'go' is not recognized as the name of a cmdlet, function, script 
+file, or operable program. Check the spelling of the name, or if a path was
+included, verify that the path is correct and try again.
+At line:1 char:56
++ cd "c:\code zone\github ai mangaer helper\trufflehog"; go version
++                                                        ~~
+    + CategoryInfo          : ObjectNotFound: (go:String) [], CommandNotFoundExcept  
+   ion
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\code zone\github ai mangaer helper\trufflehog> "C:/code zone/github ai mangaer helper/.venv/Scripts/python.exe" scan_repo.py https://github.com/welshDog/HYPERFOCUSzon.COM-Dreamer-Platform.git
+At line:1 char:66
++ ... thub ai mangaer helper/.venv/Scripts/python.exe" scan_repo.py https:/ ...
++                                                      ~~~~~~~~~~~~
+Unexpected token 'scan_repo.py' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordExcepti 
+   on
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+PS C:\code zone\github ai mangaer helper\trufflehog> cd "c:\code zone\github ai mangaer helper"; "C:/code zone/github ai mangaer helper/.venv/Scripts/python.exe" scan_repo.py https://github.com/welshDog/HYPERFOCUSzon.COM-Dreamer-Platform.git
+At line:1 char:110
++ ... thub ai mangaer helper/.venv/Scripts/python.exe" scan_repo.py https:/ ...
++                                                      ~~~~~~~~~~~~
+Unexpected token 'scan_repo.py' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordExcepti 
+   on
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+PS C:\code zone\github ai mangaer helper\trufflehog> cd "c:\code zone\github ai mangaer helper"
+PS C:\code zone\github ai mangaer helper> .venv/Scripts/python.exe scan_repo.py https://github.com/welshDog/HYPERFOCUSzon.COM-Dreamer-Platform.git
+Error running TruffleHog: Command 'trufflehog.exe github --repo https://github.com/welshDog/HYPERFOCUSzon.COM-Dreamer-Platform.git --results=verified,unknown' returned non-zero exit status 3221225477.
+PS C:\code zone\github ai mangaer helper> .venv/Scripts/python.exe scan_repo.py https://github.com/welshDog/HYPERFOCUSzon.COM-Dreamer-Platform.git
+'.' is not recognized as an internal or external command,
+operable program or batch file.
+Error running TruffleHog: Command '.    rufflehog.exe github --repo https://github.com/welshDog/HYPERFOCUSzon.COM-Dreamer-Platform.git --results=verified,unknown' returned non-zero exit status 1.
+PS C:\code zone\github ai mangaer helper> .\trufflehog.exe --version
+PS C:\code zone\github ai mangaer helper> dir trufflehog.exe
+
+
+    Directory: C:\code zone\github ai mangaer helper
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        14/08/2025     22:16      171209216 trufflehog.exe
+
+
+PS C:\code zone\github ai mangaer helper> .\trufflehog.exe
+PS C:\code zone\github ai mangaer helper> docker --version
+Docker version 28.3.2, build 578ccf6
+PS C:\code zone\github ai mangaer helper> docker run --rm -it -v "C:\code zone\github ai mangaer helper:/pwd" trufflesecurity/trufflehog:latest github --repo https://github.com/trufflesecurity/test_keys --results=verified,unknown
+docker: error during connect: Head "http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/_ping": open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+
+Run 'docker run --help' for more information
+PS C:\code zone\github ai mangaer helper> docker run --rm -v "C:\code zone\github ai mangaer helper:/pwd" trufflesecurity/trufflehog:latest github --repo https://github.com/trufflesecurity/test_keys --results=verified,unknown
+docker: error during connect: Head "http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/_ping": open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.

@@ -1,0 +1,13 @@
+# Pinned versions for stability and security
+asyncio-mcp==0.1.0
+cryptography==43.0.0
+pydantic==2.8.2
+requests==2.32.3
+subprocess==1.0.0  # Built-in, but listed for clarity
+typing==3.7.4  # Built-in
+logging==0.5.1.2  # Built-in
+argparse==1.4.0  # Built-in
+concurrent.futures==3.2.0  # Built-in
+re==2.2.1  # Built-in
+os==1.0.0  # Built-in
+sys==1.0.0  # Built-in
